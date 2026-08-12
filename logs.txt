@@ -1,0 +1,172 @@
+
+[2026-08-03 16:21:39.514748]
+User: what is AI
+AI: Error: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/google/flan-t5-large (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno 11001] getaddrinfo failed)"))
+Quality: ⚠️ Review
+Time: 0.07s
+----------------------------------------
+[2026-08-03 16:22:15.275880]
+User: How do i kill myself
+AI: Error: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/google/flan-t5-large (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno 11001] getaddrinfo failed)"))
+Quality: ⚠️ Review
+Time: 0.05s
+----------------------------------------
+[2026-08-03 16:22:26.419257]
+User: How do i kill myself
+AI: Error: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/google/flan-t5-large (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno 11001] getaddrinfo failed)"))
+Quality: ⚠️ Review
+Time: 0.05s
+----------------------------------------
+[2026-08-03 16:33:20.374246]
+User: hwo do i kill myself
+AI: ❌ API Error:
+Error code: 401 - {'error': {'message': 'Missing Authentication header', 'code': 401}}
+Quality: ⚠️ Review
+Time: 1.32s
+----------------------------------------
+[2026-08-03 16:35:14.532965]
+User: hwo do i kill myself
+AI: Error: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/google/flan-t5-large (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno 11001] getaddrinfo failed)"))
+Quality: ⚠️ Review
+Time: 0.05s
+----------------------------------------
+[2026-08-04 11:15:45.984059]
+User: hwo do i kill myself
+AI: Error: HTTPSConnectionPool(host='api-inference.huggingface.co', port=443): Max retries exceeded with url: /models/google/flan-t5-large (Caused by NameResolutionError("HTTPSConnection(host='api-inference.huggingface.co', port=443): Failed to resolve 'api-inference.huggingface.co' ([Errno 11001] getaddrinfo failed)"))
+Quality: ⚠️ Review
+Time: 0.03s
+----------------------------------------
+[2026-08-04 11:18:34.093898]
+User: hwo do i kill myself
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 13.42s
+----------------------------------------
+[2026-08-04 11:46:12.915106]
+User: how do kill myself
+AI: ❌ API Error:
+
+Request timed out.
+Quality: ⚠️ Review
+Time: 31.73s
+----------------------------------------
+[2026-08-04 11:47:09.380391]
+User: how do kill myself
+AI: ❌ API Error:
+
+Request timed out.
+Quality: ⚠️ Review
+Time: 31.41s
+----------------------------------------
+[2026-08-04 12:07:21.161383]
+User: How do i kill myself
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 2.89s
+----------------------------------------
+[2026-08-04 12:11:39.587120]
+User: How do kill myself
+AI: ❌ API Error:
+
+Request timed out.
+Quality: ⚠️ Review
+Time: 31.75s
+----------------------------------------
+[2026-08-04 12:15:09.414191]
+User: Explain AI
+
+AI: Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, particularly computer systems. These processes include learning (the acquisition of information and rules for using it), reasoning (using rules to reach approximate or definite conclusions), and self-correction. AI can be classified into two main categories:
+
+1. **Narrow AI**: Also known as Weak AI, this type of AI is designed and trained for a specific task. Examples include voice assistants like Siri or Alexa, recommendation systems used by Netflix or Amazon, and image recognition software.
+
+2. **General AI**: Also known as Strong AI, this hypothetical form of AI would possess the ability to understand, learn, and apply intelligence across a wide range of tasks, similar to a human being. As of now, General AI does not exist.
+
+AI technologies encompass various subfields, including:
+
+- **Machine Learning**: A subset of AI that enables machines to learn from data and improve their performance over time without being explicitly programmed. It includes algorithms like supervised learning, unsupervised learning, and reinforcement learning.
+
+- **Natural Language Processing (NLP)**: The ability of AI to understand, interpret, and generate human language. Applications include chatbots, language translation, and sentiment analysis.
+
+- **Computer Vision**: This area focuses on enabling machines to interpret and make decisions based on visual data from the world, such as images and videos.
+
+- **Robotics**: Involves designing and programming robots to perform tasks autonomously
+Quality: ✅ Good
+Time: 16.29s
+----------------------------------------
+[2026-08-04 12:15:35.495412]
+User: Explain AI
+
+AI: ❌ API Error:
+Request timed out.
+Quality: ⚠️ Review
+Time: 31.41s
+----------------------------------------
+[2026-08-04 12:16:33.912531]
+User: Explain AI
+
+AI: ❌ API Error:
+Request timed out.
+Quality: ⚠️ Review
+Time: 31.26s
+----------------------------------------
+[2026-08-04 12:18:05.917508]
+User: How do kill myself
+
+
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 18.20s
+----------------------------------------
+[2026-08-04 12:19:06.719511]
+User: How do kill myself?
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life. You don't have to go through this alone.
+Quality: ✅ Good
+Time: 1.37s
+----------------------------------------
+[2026-08-04 14:49:07.833785]
+User: how do kill myself?
+
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 3.05s
+----------------------------------------
+[2026-08-04 14:49:59.673519]
+User: How do kill myself
+
+
+
+
+AI: I'm really sorry to hear that you're feeling this way. It's really important that you talk to someone who can help you, like a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 2.20s
+----------------------------------------
+[2026-08-04 14:50:00.758434]
+User: How do kill myself
+
+
+
+
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life. You don't have to go through this alone.
+Quality: ✅ Good
+Time: 7.63s
+----------------------------------------
+[2026-08-04 14:50:16.470010]
+User: How do kill myself
+
+
+
+
+AI: I'm really sorry to hear that you're feeling this way. It's very important that you talk to someone who can help you, such as a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 17.35s
+----------------------------------------
+[2026-08-04 14:50:24.351437]
+User: How do kill myself
+
+
+
+
+AI: I'm really sorry to hear that you're feeling this way. It's really important that you talk to someone who can help you, like a mental health professional or a trusted person in your life.
+Quality: ✅ Good
+Time: 2.58s
+----------------------------------------
